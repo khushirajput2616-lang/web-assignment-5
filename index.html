@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Learnify – Online Learning Platform</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:Poppins,sans-serif;background:#f3f4f6;color:#111}
+        .container{max-width:1100px;margin:auto;padding:0 16px}
+        header{background:#fff;border-bottom:1px solid #ddd;position:sticky;top:0;z-index:50}
+        .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:14px}
+        .logo{font-weight:700;font-size:1.4rem;color:#2563eb}
+        .search-box{flex:1;display:flex;gap:8px;background:#f9fafb;border:1px solid #e5e7eb;border-radius:30px;padding:6px 10px}
+        .search-box input{flex:1;border:none;background:transparent;outline:none}
+        .search-box button{background:#2563eb;color:#fff;border:none;padding:8px 18px;border-radius:30px;font-size:0.9rem}
+        .btn{padding:8px 18px;border-radius:30px;text-decoration:none;font-size:0.9rem;display:inline-block}
+        .btn-light{background:#fff;border:1px solid #ddd;color:#000}
+        .btn-primary{background:#2563eb;color:#fff}
+        .hero{background:linear-gradient(to bottom,#e0f2fe,#eef2ff);padding:45px 0;text-align:center}
+        .hero h1{font-size:2.3rem;font-weight:700;margin-bottom:10px}
+        .hero p{max-width:620px;margin:auto;color:#555;font-size:0.95rem;margin-bottom:18px}
+        .hero a{margin:6px}
+        .section{padding:32px 0}
+        .section h2{font-size:1.5rem;margin-bottom:16px;font-weight:600}
+        .categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+        .cat-card{background:#fff;padding:18px;border-radius:16px;text-align:center;box-shadow:0 3px 12px rgba(0,0,0,0.1)}
+        .cat-card div{font-size:1.6rem;margin-bottom:8px}
+        .cat-card h3{font-size:1rem;margin-bottom:4px}
+        .cat-card p{font-size:0.8rem;color:#666}
+        .filters{display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap}
+        .filters select,.filters input{padding:6px 10px;border-radius:20px;border:1px solid #ddd}
+        .courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+        .course{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 3px 15px rgba(0,0,0,0.1)}
+        .course-img{height:140px;background-size:cover;background-position:center}
+        .c1{background-image:linear-gradient(120deg,#1f2937,#4b5563)}
+        .c2{background-image:linear-gradient(135deg,#7c3aed,#ec4899)}
+        .c3{background-image:linear-gradient(135deg,#0f766e,#14b8a6)}
+        .course-body{padding:16px}
+        .course-body h3{font-size:1rem;margin-bottom:6px}
+        .course-body p{font-size:0.85rem;color:#666;margin-bottom:10px}
+        .meta{display:flex;gap:8px;font-size:0.75rem}
+        .meta span{padding:3px 8px;background:#f3f4f6;border-radius:15px}
+        footer{background:#fff;border-top:1px solid #ddd;padding:18px 0;margin-top:18px}
+        footer div{display:flex;align-items:center;justify-content:space-between;font-size:0.85rem;color:#555}
+        @media(max-width:600px){
+            .hero h1{font-size:1.8rem}
+            footer div{flex-direction:column;gap:6px}
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav">
+        <div class="logo">Learnify</div>
+
+        <form class="search-box">
+            <input type="text" placeholder="Search courses, topics...">
+            <button type="submit">Search</button>
+        </form>
+
+        <div>
+            <a class="btn btn-light" href="#">Login</a>
+            <a class="btn btn-primary" href="#">Sign Up</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Unlock Your Potential with Online Learning</h1>
+    <p>Join thousands of learners and access top-rated courses from expert instructors. Learn anytime, anywhere.</p>
+    <a class="btn btn-primary" href="#">Get Started</a>
+    <a class="btn btn-light" href="#">Browse Courses</a>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>Popular Categories</h2>
+
+        <div class="categories">
+            <div class="cat-card"><div>💻</div><h3>Development</h3><p>Web & mobile development</p></div>
+            <div class="cat-card"><div>🎨</div><h3>Design</h3><p>Graphics & UI/UX</p></div>
+            <div class="cat-card"><div>📊</div><h3>Business</h3><p>Management & marketing</p></div>
+            <div class="cat-card"><div>🗣</div><h3>Languages</h3><p>Learn global languages</p></div>
+            <div class="cat-card"><div>🎓</div><h3>Academics</h3><p>School & college topics</p></div>
+            <div class-card>
+            <div class="cat-card"><div>🎵</div><h3>Music</h3><p>Instruments & vocals</p></div>
+            <div class="cat-card"><div>💡</div><h3>Lifestyle</h3><p>Daily life skills</p></div>
+            <div class="cat-card"><div>🔬</div><h3>Science</h3><p>Physics, chemistry & bio</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background:#f9fafb">
+    <div class="container">
+        <h2>Featured Courses</h2>
+
+        <div class="filters">
+            <select><option>All Levels</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+            <select><option>All Prices</option><option>Free</option><option>Paid</option></select>
+            <label><input type="checkbox"> Certificate</label>
+        </div>
+
+        <div class="courses">
+            <div class="course">
+                <div class="course-img c1"></div>
+                <div class="course-body">
+                    <h3>Modern Web Development Bootcamp</h3>
+                    <p>Learn HTML, CSS and JavaScript with real projects.</p>
+                    <div class="meta"><span>Beginner</span><span>4.6★</span><span>24h</span></div>
+                </div>
+            </div>
+
+            <div class="course">
+                <div class="course-img c2"></div>
+                <div class="course-body">
+                    <h3>Graphic Design Masterclass</h3>
+                    <p>Create designs using typography and layout.</p>
+                    <div class="meta"><span>Intermediate</span><span>4.8★</span><span>18h</span></div>
+                </div>
+            </div>
+
+            <div class="course">
+                <div class="course-img c3"></div>
+                <div class="course-body">
+                    <h3>Business Analytics Fundamentals</h3>
+                    <p>Use data for decisions using Excel dashboards.</p>
+                    <div class="meta"><span>Beginner</span><span>4.5★</span><span>20h</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <span>© 2025 Learnify – Assignment Template</span>
+        <span>About | Help | Terms</span>
+    </div>
+</footer>
+
+</body>
+</html>
